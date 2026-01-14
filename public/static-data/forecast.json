@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "fc-001",
+      "siteId": "site-001",
+      "provider": "WindOps AI",
+      "horizon": "24h",
+      "status": "active",
+      "runTimestamp": "2025-01-08T06:00:00Z",
+      "accuracy": {
+        "mae": 4.2,
+        "rmse": 5.8,
+        "mape": 8.5
+      },
+      "points": [
+        {"timestamp": "2025-01-08T07:00:00Z", "powerP10": 70200, "powerP50": 87750, "powerP90": 105300, "windSpeed": 8.5, "confidence": 92, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T08:00:00Z", "powerP10": 68445, "powerP50": 85556, "powerP90": 102668, "windSpeed": 8.2, "confidence": 91, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T09:00:00Z", "powerP10": 64350, "powerP50": 80438, "powerP90": 96525, "windSpeed": 7.8, "confidence": 90, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerP10": 52650, "powerP50": 65813, "powerP90": 78975, "windSpeed": 6.5, "confidence": 88, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T15:00:00Z", "powerP10": 46800, "powerP50": 58500, "powerP90": 70200, "windSpeed": 5.8, "confidence": 85, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T18:00:00Z", "powerP10": 58500, "powerP50": 73125, "powerP90": 87750, "windSpeed": 7.2, "confidence": 82, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T21:00:00Z", "powerP10": 70200, "powerP50": 87750, "powerP90": 105300, "windSpeed": 8.8, "confidence": 78, "riskFlag": "medium"},
+        {"timestamp": "2025-01-09T00:00:00Z", "powerP10": 76050, "powerP50": 95063, "powerP90": 114075, "windSpeed": 9.5, "confidence": 75, "riskFlag": "medium"}
+      ]
+    },
+    {
+      "id": "fc-002",
+      "siteId": "site-002",
+      "provider": "WindOps AI",
+      "horizon": "24h",
+      "status": "active",
+      "runTimestamp": "2025-01-08T06:00:00Z",
+      "accuracy": {
+        "mae": 3.8,
+        "rmse": 5.2,
+        "mape": 7.2
+      },
+      "points": [
+        {"timestamp": "2025-01-08T07:00:00Z", "powerP10": 280000, "powerP50": 320000, "powerP90": 360000, "windSpeed": 9.2, "confidence": 93, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerP10": 240000, "powerP50": 280000, "powerP90": 320000, "windSpeed": 7.5, "confidence": 88, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T18:00:00Z", "powerP10": 260000, "powerP50": 300000, "powerP90": 340000, "windSpeed": 8.2, "confidence": 82, "riskFlag": "medium"},
+        {"timestamp": "2025-01-09T00:00:00Z", "powerP10": 300000, "powerP50": 340000, "powerP90": 380000, "windSpeed": 10.1, "confidence": 75, "riskFlag": "medium"}
+      ]
+    },
+    {
+      "id": "fc-003",
+      "siteId": "site-003",
+      "provider": "WindOps AI",
+      "horizon": "24h",
+      "status": "active",
+      "runTimestamp": "2025-01-08T06:00:00Z",
+      "accuracy": {
+        "mae": 5.1,
+        "rmse": 6.8,
+        "mape": 10.2
+      },
+      "points": [
+        {"timestamp": "2025-01-08T07:00:00Z", "powerP10": 37500, "powerP50": 45000, "powerP90": 52500, "windSpeed": 7.5, "confidence": 90, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerP10": 30000, "powerP50": 37500, "powerP90": 45000, "windSpeed": 6.2, "confidence": 85, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T18:00:00Z", "powerP10": 33750, "powerP50": 41250, "powerP90": 48750, "windSpeed": 6.8, "confidence": 80, "riskFlag": "low"},
+        {"timestamp": "2025-01-09T00:00:00Z", "powerP10": 41250, "powerP50": 48750, "powerP90": 56250, "windSpeed": 8.0, "confidence": 72, "riskFlag": "medium"}
+      ]
+    },
+    {
+      "id": "fc-004",
+      "siteId": "site-004",
+      "provider": "WindOps AI",
+      "horizon": "24h",
+      "status": "active",
+      "runTimestamp": "2025-01-08T06:00:00Z",
+      "accuracy": {
+        "mae": 3.5,
+        "rmse": 4.8,
+        "mape": 6.8
+      },
+      "points": [
+        {"timestamp": "2025-01-08T07:00:00Z", "powerP10": 42000, "powerP50": 48600, "powerP90": 55200, "windSpeed": 9.8, "confidence": 94, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerP10": 36000, "powerP50": 42000, "powerP90": 48000, "windSpeed": 8.2, "confidence": 89, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T18:00:00Z", "powerP10": 39000, "powerP50": 45000, "powerP90": 51000, "windSpeed": 8.8, "confidence": 84, "riskFlag": "low"},
+        {"timestamp": "2025-01-09T00:00:00Z", "powerP10": 45000, "powerP50": 51600, "powerP90": 58200, "windSpeed": 10.5, "confidence": 78, "riskFlag": "medium"}
+      ]
+    },
+    {
+      "id": "fc-005",
+      "siteId": "site-005",
+      "provider": "WindOps AI",
+      "horizon": "24h",
+      "status": "active",
+      "runTimestamp": "2025-01-08T06:00:00Z",
+      "accuracy": {
+        "mae": 4.0,
+        "rmse": 5.5,
+        "mape": 7.8
+      },
+      "points": [
+        {"timestamp": "2025-01-08T07:00:00Z", "powerP10": 105000, "powerP50": 118500, "powerP90": 132000, "windSpeed": 8.9, "confidence": 92, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerP10": 90000, "powerP50": 105000, "powerP90": 120000, "windSpeed": 7.5, "confidence": 87, "riskFlag": "low"},
+        {"timestamp": "2025-01-08T18:00:00Z", "powerP10": 97500, "powerP50": 112500, "powerP90": 127500, "windSpeed": 8.2, "confidence": 81, "riskFlag": "low"},
+        {"timestamp": "2025-01-09T00:00:00Z", "powerP10": 112500, "powerP50": 127500, "powerP90": 142500, "windSpeed": 9.5, "confidence": 74, "riskFlag": "medium"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "data": [
+    {
+      "id": "tkt-001",
+      "title": "Critical gearbox bearing failure imminent - WTG-06",
+      "description": "Main bearing temperature trending 15-20C above baseline with periodic spikes. Oil debris analysis shows elevated metallic particle count. Immediate inspection and potential bearing replacement required.",
+      "turbineId": "turb-006",
+      "siteId": "site-001",
+      "component": "gearbox",
+      "priority": "urgent",
+      "status": "in_progress",
+      "assignee": "Ahmad Khalil",
+      "dueDate": "2025-01-10T00:00:00Z",
+      "slaBreach": false,
+      "linkedCaseId": "hc-001",
+      "createdAt": "2025-01-05T12:00:00Z",
+      "updatedAt": "2025-01-07T20:00:00Z",
+      "comments": [
+        {
+          "id": "cmt-001",
+          "author": "Ahmad Khalil",
+          "content": "On-site inspection scheduled for tomorrow. Coordinating with Vestas tech support.",
+          "timestamp": "2025-01-07T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tkt-002",
+      "title": "Generator winding temperature critical - RAK-03",
+      "description": "Stator winding temperature 25C above normal, indicating potential insulation breakdown. Turbine shut down pending investigation.",
+      "turbineId": "turb-017",
+      "siteId": "site-003",
+      "component": "generator",
+      "priority": "urgent",
+      "status": "scheduled",
+      "assignee": "Sarah Johnson",
+      "dueDate": "2025-01-09T00:00:00Z",
+      "slaBreach": false,
+      "linkedCaseId": "hc-002",
+      "createdAt": "2025-01-06T08:00:00Z",
+      "updatedAt": "2025-01-07T14:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "tkt-003",
+      "title": "Pitch system inspection - SUR-03",
+      "description": "Pitch motor current elevated on blade 2. Scheduled for inspection during next maintenance window.",
+      "turbineId": "turb-028",
+      "siteId": "site-005",
+      "component": "pitch_system",
+      "priority": "high",
+      "status": "triaged",
+      "assignee": "Ravi Kumar",
+      "dueDate": "2025-01-15T00:00:00Z",
+      "slaBreach": false,
+      "linkedCaseId": "hc-003",
+      "createdAt": "2025-01-05T14:00:00Z",
+      "updatedAt": "2025-01-07T10:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "tkt-004",
+      "title": "Routine blade inspection - WTG-02",
+      "description": "Annual blade inspection due. Visual inspection and drone survey recommended.",
+      "turbineId": "turb-002",
+      "siteId": "site-001",
+      "component": "blade",
+      "priority": "medium",
+      "status": "scheduled",
+      "assignee": "Mohammed Ali",
+      "dueDate": "2025-01-20T00:00:00Z",
+      "slaBreach": false,
+      "linkedCaseId": null,
+      "createdAt": "2025-01-02T10:00:00Z",
+      "updatedAt": "2025-01-05T16:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "tkt-005",
+      "title": "Oil change - DAJ-01",
+      "description": "Scheduled gearbox oil change per maintenance schedule.",
+      "turbineId": "turb-007",
+      "siteId": "site-002",
+      "component": "gearbox",
+      "priority": "low",
+      "status": "new",
+      "assignee": null,
+      "dueDate": "2025-01-25T00:00:00Z",
+      "slaBreach": false,
+      "linkedCaseId": null,
+      "createdAt": "2025-01-03T08:00:00Z",
+      "updatedAt": "2025-01-03T08:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "tkt-006",
+      "title": "Yaw bearing greasing - KWT-01",
+      "description": "Routine yaw bearing lubrication maintenance.",
+      "turbineId": "turb-021",
+      "siteId": "site-004",
+      "component": "yaw_system",
+      "priority": "medium",
+      "status": "resolved",
+      "assignee": "Omar Hassan",
+      "dueDate": "2025-01-06T00:00:00Z",
+      "slaBreach": false,
+      "linkedCaseId": null,
+      "createdAt": "2024-12-28T12:00:00Z",
+      "updatedAt": "2025-01-06T10:00:00Z",
+      "comments": [
+        {
+          "id": "cmt-002",
+          "author": "Omar Hassan",
+          "content": "Completed greasing procedure. All parameters nominal.",
+          "timestamp": "2025-01-06T10:00:00Z"
+        }
+      ]
+    }
+  ]
+}

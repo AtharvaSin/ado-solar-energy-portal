@@ -1,0 +1,130 @@
+{
+  "data": [
+    {
+      "id": "hc-001",
+      "turbineId": "turb-006",
+      "siteId": "site-001",
+      "component": "gearbox",
+      "severity": "critical",
+      "confidence": 94,
+      "predictedFailureWindow": {
+        "earliest": "2025-01-10T00:00:00Z",
+        "mostLikely": "2025-01-13T00:00:00Z",
+        "latest": "2025-01-18T00:00:00Z"
+      },
+      "status": "acknowledged",
+      "evidence": [
+        {
+          "signal": "gearbox_bearing_temp",
+          "description": "Main bearing temperature trending 15-20C above baseline with periodic spikes",
+          "correlation": 0.92,
+          "timestamp": "2025-01-06T18:00:00Z"
+        },
+        {
+          "signal": "gearbox_vibration_x",
+          "description": "Increasing vibration amplitude in X-axis, characteristic of bearing wear pattern",
+          "correlation": 0.88,
+          "timestamp": "2025-01-07T12:00:00Z"
+        }
+      ],
+      "createdAt": "2025-01-04T20:00:00Z",
+      "updatedAt": "2025-01-07T22:00:00Z"
+    },
+    {
+      "id": "hc-002",
+      "turbineId": "turb-017",
+      "siteId": "site-003",
+      "component": "generator",
+      "severity": "critical",
+      "confidence": 91,
+      "predictedFailureWindow": {
+        "earliest": "2025-01-09T00:00:00Z",
+        "mostLikely": "2025-01-11T00:00:00Z",
+        "latest": "2025-01-15T00:00:00Z"
+      },
+      "status": "converted",
+      "evidence": [
+        {
+          "signal": "generator_winding_temp",
+          "description": "Stator winding temperature 25C above normal, indicating potential insulation breakdown",
+          "correlation": 0.94,
+          "timestamp": "2025-01-07T16:00:00Z"
+        }
+      ],
+      "createdAt": "2025-01-03T14:00:00Z",
+      "updatedAt": "2025-01-07T10:00:00Z"
+    },
+    {
+      "id": "hc-003",
+      "turbineId": "turb-028",
+      "siteId": "site-005",
+      "component": "pitch_system",
+      "severity": "high",
+      "confidence": 87,
+      "predictedFailureWindow": {
+        "earliest": "2025-01-12T00:00:00Z",
+        "mostLikely": "2025-01-18T00:00:00Z",
+        "latest": "2025-01-25T00:00:00Z"
+      },
+      "status": "new",
+      "evidence": [
+        {
+          "signal": "pitch_motor_current",
+          "description": "Pitch motor current draw elevated by 20% on blade 2",
+          "correlation": 0.85,
+          "timestamp": "2025-01-06T08:00:00Z"
+        }
+      ],
+      "createdAt": "2025-01-05T10:00:00Z",
+      "updatedAt": "2025-01-07T08:00:00Z"
+    },
+    {
+      "id": "hc-004",
+      "turbineId": "turb-012",
+      "siteId": "site-002",
+      "component": "yaw_system",
+      "severity": "medium",
+      "confidence": 78,
+      "predictedFailureWindow": {
+        "earliest": "2025-01-20T00:00:00Z",
+        "mostLikely": "2025-01-28T00:00:00Z",
+        "latest": "2025-02-10T00:00:00Z"
+      },
+      "status": "monitoring",
+      "evidence": [
+        {
+          "signal": "yaw_bearing_temp",
+          "description": "Yaw bearing temperature slightly elevated during high wind operation",
+          "correlation": 0.72,
+          "timestamp": "2025-01-05T22:00:00Z"
+        }
+      ],
+      "createdAt": "2025-01-02T16:00:00Z",
+      "updatedAt": "2025-01-06T14:00:00Z"
+    },
+    {
+      "id": "hc-005",
+      "turbineId": "turb-021",
+      "siteId": "site-004",
+      "component": "blade",
+      "severity": "low",
+      "confidence": 65,
+      "predictedFailureWindow": {
+        "earliest": "2025-02-01T00:00:00Z",
+        "mostLikely": "2025-02-15T00:00:00Z",
+        "latest": "2025-03-01T00:00:00Z"
+      },
+      "status": "monitoring",
+      "evidence": [
+        {
+          "signal": "blade_strain_gauge",
+          "description": "Minor strain anomaly detected on blade 1 root section",
+          "correlation": 0.62,
+          "timestamp": "2025-01-04T12:00:00Z"
+        }
+      ],
+      "createdAt": "2025-01-01T08:00:00Z",
+      "updatedAt": "2025-01-05T10:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "data": [
+    {
+      "turbineId": "turb-001",
+      "startTime": "2025-01-08T10:00:00Z",
+      "endTime": "2025-01-08T12:00:00Z",
+      "resolution": "10min",
+      "points": [
+        {"timestamp": "2025-01-08T11:50:00Z", "powerOutput": 3825, "windSpeed": 9.2, "rotorSpeed": 10.5, "pitchAngle": 2.1, "yawPosition": 185, "ambientTemp": 28, "gearboxTemp": 52, "generatorTemp": 68, "nacelleTemp": 35, "availability": 1},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerOutput": 3780, "windSpeed": 9.0, "rotorSpeed": 10.3, "pitchAngle": 2.0, "yawPosition": 187, "ambientTemp": 29, "gearboxTemp": 53, "generatorTemp": 69, "nacelleTemp": 36, "availability": 1}
+      ]
+    },
+    {
+      "turbineId": "turb-006",
+      "startTime": "2025-01-08T10:00:00Z",
+      "endTime": "2025-01-08T12:00:00Z",
+      "resolution": "10min",
+      "points": [
+        {"timestamp": "2025-01-08T11:50:00Z", "powerOutput": 0, "windSpeed": 8.5, "rotorSpeed": 0, "pitchAngle": 90, "yawPosition": 180, "ambientTemp": 28, "gearboxTemp": 75, "generatorTemp": 45, "nacelleTemp": 32, "availability": 0},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerOutput": 0, "windSpeed": 8.3, "rotorSpeed": 0, "pitchAngle": 90, "yawPosition": 180, "ambientTemp": 29, "gearboxTemp": 76, "generatorTemp": 45, "nacelleTemp": 33, "availability": 0}
+      ]
+    },
+    {
+      "turbineId": "turb-007",
+      "startTime": "2025-01-08T10:00:00Z",
+      "endTime": "2025-01-08T12:00:00Z",
+      "resolution": "10min",
+      "points": [
+        {"timestamp": "2025-01-08T11:50:00Z", "powerOutput": 4930, "windSpeed": 9.5, "rotorSpeed": 11.2, "pitchAngle": 1.8, "yawPosition": 192, "ambientTemp": 25, "gearboxTemp": 55, "generatorTemp": 72, "nacelleTemp": 33, "availability": 1},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerOutput": 4850, "windSpeed": 9.3, "rotorSpeed": 11.0, "pitchAngle": 1.7, "yawPosition": 194, "ambientTemp": 26, "gearboxTemp": 56, "generatorTemp": 73, "nacelleTemp": 34, "availability": 1}
+      ]
+    },
+    {
+      "turbineId": "turb-017",
+      "startTime": "2025-01-08T10:00:00Z",
+      "endTime": "2025-01-08T12:00:00Z",
+      "resolution": "10min",
+      "points": [
+        {"timestamp": "2025-01-08T11:50:00Z", "powerOutput": 0, "windSpeed": 7.8, "rotorSpeed": 0, "pitchAngle": 90, "yawPosition": 175, "ambientTemp": 30, "gearboxTemp": 48, "generatorTemp": 95, "nacelleTemp": 38, "availability": 0},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerOutput": 0, "windSpeed": 7.6, "rotorSpeed": 0, "pitchAngle": 90, "yawPosition": 175, "ambientTemp": 31, "gearboxTemp": 48, "generatorTemp": 96, "nacelleTemp": 39, "availability": 0}
+      ]
+    },
+    {
+      "turbineId": "turb-021",
+      "startTime": "2025-01-08T10:00:00Z",
+      "endTime": "2025-01-08T12:00:00Z",
+      "resolution": "10min",
+      "points": [
+        {"timestamp": "2025-01-08T11:50:00Z", "powerOutput": 4050, "windSpeed": 10.1, "rotorSpeed": 11.5, "pitchAngle": 1.5, "yawPosition": 165, "ambientTemp": 32, "gearboxTemp": 58, "generatorTemp": 75, "nacelleTemp": 40, "availability": 1},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerOutput": 4020, "windSpeed": 9.9, "rotorSpeed": 11.3, "pitchAngle": 1.4, "yawPosition": 167, "ambientTemp": 33, "gearboxTemp": 59, "generatorTemp": 76, "nacelleTemp": 41, "availability": 1}
+      ]
+    },
+    {
+      "turbineId": "turb-026",
+      "startTime": "2025-01-08T10:00:00Z",
+      "endTime": "2025-01-08T12:00:00Z",
+      "resolution": "10min",
+      "points": [
+        {"timestamp": "2025-01-08T11:50:00Z", "powerOutput": 4640, "windSpeed": 8.9, "rotorSpeed": 10.3, "pitchAngle": 2.2, "yawPosition": 210, "ambientTemp": 27, "gearboxTemp": 54, "generatorTemp": 70, "nacelleTemp": 34, "availability": 1},
+        {"timestamp": "2025-01-08T12:00:00Z", "powerOutput": 4580, "windSpeed": 8.7, "rotorSpeed": 10.1, "pitchAngle": 2.1, "yawPosition": 212, "ambientTemp": 28, "gearboxTemp": 55, "generatorTemp": 71, "nacelleTemp": 35, "availability": 1}
+      ]
+    }
+  ]
+}

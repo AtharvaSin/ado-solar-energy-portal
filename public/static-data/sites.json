@@ -1,0 +1,119 @@
+{
+  "data": [
+    {
+      "id": "site-001",
+      "name": "Al Dhafra Wind Farm",
+      "region": "Western Region",
+      "country": "AE",
+      "latitude": 23.8353,
+      "longitude": 53.6472,
+      "timezone": "Asia/Dubai",
+      "totalCapacityKw": 117000,
+      "turbineCount": 26,
+      "commissionDate": "2023-06-15T00:00:00Z",
+      "status": "operational",
+      "summary": {
+        "siteId": "site-001",
+        "currentPowerKw": 87450,
+        "capacityFactor": 74.7,
+        "turbinesRunning": 24,
+        "turbinesOffline": 1,
+        "turbinesMaintenance": 1,
+        "avgWindSpeed": 8.2,
+        "lastUpdated": "2025-01-08T12:00:00Z"
+      }
+    },
+    {
+      "id": "site-002",
+      "name": "Dumat Al Jandal Wind Farm",
+      "region": "Al Jawf",
+      "country": "SA",
+      "latitude": 29.8117,
+      "longitude": 39.8694,
+      "timezone": "Asia/Riyadh",
+      "totalCapacityKw": 400000,
+      "turbineCount": 99,
+      "commissionDate": "2022-08-22T00:00:00Z",
+      "status": "operational",
+      "summary": {
+        "siteId": "site-002",
+        "currentPowerKw": 312000,
+        "capacityFactor": 78.0,
+        "turbinesRunning": 95,
+        "turbinesOffline": 2,
+        "turbinesMaintenance": 2,
+        "avgWindSpeed": 9.1,
+        "lastUpdated": "2025-01-08T12:00:00Z"
+      }
+    },
+    {
+      "id": "site-003",
+      "name": "Ras Al Khaimah Wind Park",
+      "region": "Ras Al Khaimah",
+      "country": "AE",
+      "latitude": 25.7617,
+      "longitude": 55.9523,
+      "timezone": "Asia/Dubai",
+      "totalCapacityKw": 75000,
+      "turbineCount": 14,
+      "commissionDate": "2024-03-10T00:00:00Z",
+      "status": "partial",
+      "summary": {
+        "siteId": "site-003",
+        "currentPowerKw": 45000,
+        "capacityFactor": 60.0,
+        "turbinesRunning": 10,
+        "turbinesOffline": 2,
+        "turbinesMaintenance": 2,
+        "avgWindSpeed": 7.5,
+        "lastUpdated": "2025-01-08T12:00:00Z"
+      }
+    },
+    {
+      "id": "site-004",
+      "name": "Kuwait Al Shagaya Wind Farm",
+      "region": "Al Jahra Governorate",
+      "country": "KW",
+      "latitude": 29.2036,
+      "longitude": 47.3475,
+      "timezone": "Asia/Kuwait",
+      "totalCapacityKw": 60000,
+      "turbineCount": 12,
+      "commissionDate": "2021-11-30T00:00:00Z",
+      "status": "operational",
+      "summary": {
+        "siteId": "site-004",
+        "currentPowerKw": 48600,
+        "capacityFactor": 81.0,
+        "turbinesRunning": 12,
+        "turbinesOffline": 0,
+        "turbinesMaintenance": 0,
+        "avgWindSpeed": 9.8,
+        "lastUpdated": "2025-01-08T12:00:00Z"
+      }
+    },
+    {
+      "id": "site-005",
+      "name": "Sur Wind Energy Project",
+      "region": "Ash Sharqiyah South",
+      "country": "OM",
+      "latitude": 22.5667,
+      "longitude": 59.5289,
+      "timezone": "Asia/Muscat",
+      "totalCapacityKw": 150000,
+      "turbineCount": 28,
+      "commissionDate": "2024-09-05T00:00:00Z",
+      "status": "operational",
+      "summary": {
+        "siteId": "site-005",
+        "currentPowerKw": 118500,
+        "capacityFactor": 79.0,
+        "turbinesRunning": 27,
+        "turbinesOffline": 0,
+        "turbinesMaintenance": 1,
+        "avgWindSpeed": 8.9,
+        "lastUpdated": "2025-01-08T12:00:00Z"
+      }
+    }
+  ]
+}
