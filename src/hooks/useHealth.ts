@@ -27,14 +27,11 @@ export const healthKeys = {
  * @returns Promise resolving to array of HealthCase objects
  */
 async function fetchHealthCases(severity?: Severity): Promise<HealthCase[]> {
-  const cases = await apiFetch<HealthCase[]>('/health');
+  const endpoint = severity
+    ? `/health/cases?severity=${encodeURIComponent(severity)}`
+    : '/health/cases';
 
-  // Filter by severity client-side for static fallback
-  if (severity && Array.isArray(cases)) {
-    return cases.filter((c) => c.severity === severity);
-  }
-
-  return cases;
+  return apiFetch<HealthCase[]>(endpoint);
 }
 
 /**
@@ -43,18 +40,7 @@ async function fetchHealthCases(severity?: Severity): Promise<HealthCase[]> {
  * @returns Promise resolving to a HealthCase object
  */
 async function fetchHealthCase(caseId: string): Promise<HealthCase> {
-  const cases = await apiFetch<HealthCase[]>('/health');
-
-  // Find by ID client-side for static fallback
-  const healthCase = Array.isArray(cases)
-    ? cases.find((c) => c.id === caseId)
-    : undefined;
-
-  if (healthCase) {
-    return healthCase;
-  }
-
-  throw new Error(`Health case not found: ${caseId}`);
+  return apiFetch<HealthCase>(`/health/cases/${encodeURIComponent(caseId)}`);
 }
 
 /**

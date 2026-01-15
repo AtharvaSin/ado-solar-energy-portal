@@ -62,18 +62,7 @@ async function fetchTickets(status?: TicketStatus): Promise<Ticket[]> {
  * @returns Promise resolving to a Ticket object
  */
 async function fetchTicket(ticketId: string): Promise<Ticket> {
-  const tickets = await apiFetch<Ticket[]>('/tickets');
-
-  // Find by ID client-side for static fallback
-  const ticket = Array.isArray(tickets)
-    ? tickets.find((t) => t.id === ticketId)
-    : undefined;
-
-  if (ticket) {
-    return ticket;
-  }
-
-  throw new Error(`Ticket not found: ${ticketId}`);
+  return apiFetch<Ticket>(`/tickets/${encodeURIComponent(ticketId)}`);
 }
 
 /**

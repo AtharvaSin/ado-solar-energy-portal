@@ -157,6 +157,68 @@ export interface Site {
    * Current operational status of the site
    */
   status: SiteStatus;
+
+  // ----- Extended Attributes (Industry-Standard) -----
+
+  /**
+   * DC to AC capacity ratio (typically 1.2-1.4 for modern plants)
+   */
+  dcAcRatio: number;
+
+  /**
+   * Individual panel wattage in Wp
+   */
+  panelWattage: number;
+
+  /**
+   * Bifacial gain factor (0-0.15 typically, 0 for monofacial)
+   */
+  bifacialGain: number;
+
+  /**
+   * Land area in hectares
+   */
+  landAreaHa: number;
+
+  /**
+   * Ground Coverage Ratio (GCR) - ratio of panel area to land area
+   */
+  groundCoverageRatio: number;
+
+  /**
+   * Grid connection voltage level in kV
+   */
+  gridConnectionKv: number;
+
+  /**
+   * PPA (Power Purchase Agreement) rate in USD/kWh
+   */
+  ppaRateUsdKwh: number;
+
+  /**
+   * Grid CO2 emission factor in kg CO2/kWh
+   */
+  gridCo2FactorKgKwh: number;
+
+  /**
+   * O&M contract cost in USD/kW/year
+   */
+  omCostUsdKwYear: number;
+
+  /**
+   * Warranty expiry date (ISO 8601)
+   */
+  warrantyExpiry: string;
+
+  /**
+   * Grid code compliance standard
+   */
+  gridCodeCompliance: 'uae_dewa' | 'uae_adwea' | 'saudi_sec' | 'kuwait_mew' | 'oman_opwp';
+
+  /**
+   * Cumulative degradation factor based on age (0-1, where 1 = no degradation)
+   */
+  cumulativeDegradationFactor: number;
 }
 
 /**
@@ -254,6 +316,43 @@ export interface SiteSummary {
    * Timestamp of the last data update (ISO 8601)
    */
   lastUpdated: string;
+
+  // ----- Extended Performance Metrics -----
+
+  /**
+   * Current soiling index (0-1, where 1 = clean)
+   */
+  soilingIndex: number;
+
+  /**
+   * Days since last cleaning
+   */
+  daysSinceLastCleaning: number;
+
+  /**
+   * Energy lost to clipping today (kWh)
+   */
+  clippingLossKwh: number;
+
+  /**
+   * Energy lost to soiling today (kWh)
+   */
+  soilingLossKwh: number;
+
+  /**
+   * Curtailment energy today (kWh)
+   */
+  curtailmentKwh: number;
+
+  /**
+   * Grid export revenue today (USD)
+   */
+  revenueTodayUsd: number;
+
+  /**
+   * Grid export revenue month-to-date (USD)
+   */
+  revenueMtdUsd: number;
 }
 
 /**

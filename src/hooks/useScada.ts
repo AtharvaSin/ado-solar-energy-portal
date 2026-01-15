@@ -27,35 +27,17 @@ export const scadaKeys = {
 /**
  * Fetches SCADA timeseries data for an inverter
  * @param inverterId - The inverter ID to fetch SCADA data for
- * @param _hours - Number of hours of historical data to fetch (used by MSW, ignored for static)
+ * @param hours - Number of hours of historical data to fetch
  * @returns Promise resolving to ScadaTimeseries object
  */
 async function fetchScada(
   inverterId: string,
-  _hours: number
+  hours: number
 ): Promise<ScadaTimeseries> {
-  // For static fallback, we'll fetch all SCADA data and filter client-side
-  const scadaData = await apiFetch<ScadaTimeseries[]>('/scada');
-
-  // Find the timeseries for this inverter
-  const inverterScada = Array.isArray(scadaData)
-    ? scadaData.find((s) => s.inverterId === inverterId)
-    : undefined;
-
-  if (inverterScada) {
-    // Filter by hours if needed (for static data, just return what we have)
-    return inverterScada;
-  }
-
-  // Return empty timeseries if not found
-  const now = new Date().toISOString();
-  return {
-    inverterId,
-    points: [],
-    startTime: now,
-    endTime: now,
-    resolution: '10min',
-  };
+  // Call the specific inverter endpoint with hours parameter
+  return apiFetch<ScadaTimeseries>(
+    `/scada/${encodeURIComponent(inverterId)}?hours=${hours}`
+  );
 }
 
 /**

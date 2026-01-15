@@ -37,9 +37,10 @@ export const forecastHandlers = [
   http.get('/api/forecast/latest', async ({ request }) => {
     await delay(API_DELAYS.STANDARD);
     const url = new URL(request.url);
+    const siteId = url.searchParams.get('siteId') || 'site-001';
     const horizon = url.searchParams.get('horizon') || 'day_ahead';
 
-    const latestRun = getLatestForecastRun(horizon);
+    const latestRun = getLatestForecastRun(siteId, horizon);
     if (!latestRun) {
       return HttpResponse.json(
         { error: 'No forecast available', code: 'FORECAST_NOT_FOUND' },

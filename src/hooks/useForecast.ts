@@ -45,7 +45,7 @@ export const forecastKeys = {
  * @returns Promise resolving to array of ForecastRun objects
  */
 async function fetchForecastRuns(): Promise<ForecastRunWithPoints[]> {
-  return apiFetch<ForecastRunWithPoints[]>('/forecast');
+  return apiFetch<ForecastRunWithPoints[]>('/forecast/runs');
 }
 
 /**
@@ -54,7 +54,7 @@ async function fetchForecastRuns(): Promise<ForecastRunWithPoints[]> {
  * @returns Promise resolving to ForecastRun object
  */
 async function fetchLatestForecast(horizon: string): Promise<ForecastRunWithPoints> {
-  const forecasts = await apiFetch<ForecastRunWithPoints[]>('/forecast');
+  const forecasts = await apiFetch<ForecastRunWithPoints[]>('/forecast/runs');
 
   // Filter by horizon and get the latest
   const filtered = Array.isArray(forecasts)
@@ -83,23 +83,12 @@ async function fetchForecastDetail(
   runId: string,
   siteId?: string
 ): Promise<ForecastRunWithPoints> {
-  const forecasts = await apiFetch<ForecastRunWithPoints[]>('/forecast');
+  // Build the endpoint with optional siteId query parameter
+  const endpoint = siteId
+    ? `/forecast/${runId}?siteId=${encodeURIComponent(siteId)}`
+    : `/forecast/${runId}`;
 
-  // Find by ID or siteId
-  let forecast = Array.isArray(forecasts)
-    ? forecasts.find((f) => f.id === runId)
-    : undefined;
-
-  // If siteId is provided, try to find by siteId instead
-  if (!forecast && siteId && Array.isArray(forecasts)) {
-    forecast = forecasts.find((f) => f.siteId === siteId);
-  }
-
-  if (forecast) {
-    return forecast;
-  }
-
-  throw new Error(`Forecast not found: ${runId}`);
+  return apiFetch<ForecastRunWithPoints>(endpoint);
 }
 
 /**
